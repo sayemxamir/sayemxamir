@@ -1,161 +1,109 @@
-# Hey, I'm Sayem!
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:00C9FF,50:7B2FF7,100:FF00CC&text=SAYEM&fontSize=75&fontColor=ffffff&animation=fadeIn&stroke=7B2FF7&strokeWidth=2" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Muhammad+Sayem;Computer+Science+Student+%40+UET+Lahore;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality" alt="Typing Animation" />
-</p>
+\<h1 align="center">𝐇𝐄𝐘, 𝐈'𝐌 𝐒𝐀𝐘𝐄𝐌\</h1>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sayemxamir&label=PROFILE+VIEWS&color=7B2FF7&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/sayemxamir?label=FOLLOWERS&style=for-the-badge&color=00C9FF" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090A1A,50:312E81,100:06B6D4&text=SAYEM&fontSize=85&fontColor=FFFFFF&animation=fadeIn&stroke=06B6D4&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:090A1A,50:312E81,100:06B6D4\&text=SAYEM\&fontSize=85\&fontColor=FFFFFF\&animation=fadeIn\&stroke=06B6D4\&strokeWidth=1)" width="100%" />
+\</p>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Science+Student+%40+UET+Lahore;Exploring+Artificial+Intelligence;Learning+Software+Engineering;Turning+Ideas+Into+Digital+Experiences;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Computer+Science+Student+%40+UET+Lahore;Exploring+Artificial+Intelligence;Learning+Software+Engineering;Turning+Ideas+Into+Digital+Experiences;Always+Learning.+Always+Building)." /> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sayemxamir&style=for-the-badge&color=312E81&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sayemxamir\&style=for-the-badge\&color=312E81\&label=PROFILE+VIEWS)" />   \<img src="[https://img.shields.io/github/followers/sayemxamir?style=for-the-badge&color=0891B2&label=FOLLOWERS](https://img.shields.io/github/followers/sayemxamir?style=for-the-badge\&color=0891B2\&label=FOLLOWERS)" /> \</p>
 
 ---
 
-## ✦ ABOUT ME
+## 𝐀𝐁𝐎𝐔𝐓 𝐌𝐄
 
-Hey! I'm **Muhammad Sayem**, a Computer Science student at **University of Engineering and Technology (UET), Lahore**.
+Hey, I'm **Muhammad Sayem**, a Computer Science student at the **University of Engineering and Technology, Lahore**.
 
-I'm passionate about Artificial Intelligence, Software Engineering, and emerging technologies. I love exploring innovative ideas, experimenting with different tools, and transforming concepts into meaningful digital solutions.
+I'm passionate about technology, Artificial Intelligence, and Software Engineering. I enjoy exploring new ideas, learning how technology works, and building meaningful digital experiences.
 
-- 🎓 BS Computer Science — UET Lahore ('30)
-- 🤖 Exploring Artificial Intelligence and intelligent systems
-- 💻 Interested in Software Engineering and development
-- 🌱 Continuously learning and expanding my technical skills
-- 🚀 Building projects and exploring real-world applications
-- 🤝 Open to collaboration, innovation, and learning opportunities
-
-<p align="center">
-  <i>"Dream big. Learn continuously. Build something meaningful."</i>
-</p>
+- 🎓 BS Computer Science — UET Lahore
+- 💻 Learning programming and software development
+- 🤖 Exploring Artificial Intelligence and emerging technologies
+- 🚀 Interested in building solutions to real-world problems
+- 🌐 Exploring the world of modern web technologies
+- 🤝 Open to collaboration and meaningful opportunities
 
 ---
 
-## ✦ CURRENT FOCUS
+## 𝐁𝐄𝐘𝐎𝐍𝐃 𝐓𝐇𝐄 𝐂𝐎𝐃𝐄
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-7B2FF7?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Software_Engineering-00C9FF?style=for-the-badge&logo=visualstudiocode&logoColor=black" />
-  <img src="https://img.shields.io/badge/Innovation-FF00CC?style=for-the-badge&logo=lightning&logoColor=white" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://user-images.githubusercontent.com/74038190/212750337-1a2e8f6b-c1cb-4e58-9a2d-99f1ef6d4d52.gif](https://user-images.githubusercontent.com/74038190/212750337-1a2e8f6b-c1cb-4e58-9a2d-99f1ef6d4d52.gif)" width="85%" alt="Developer coding animation" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>Think creatively. Code intelligently. Build purposefully.\</b>
+\</p>
+
+---
+
+## 𝐓𝐄𝐂𝐇 𝐒𝐓𝐀𝐂𝐊
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cpp,python,js,html,css&theme=dark](https://skillicons.dev/icons?i=cpp,python,js,html,css\&theme=dark)" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \</p>
+
+---
+
+## 𝐂𝐔𝐑𝐑𝐄𝐍𝐓 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓𝐒
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge\&logo=openai\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Software_Engineering-0891B2?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Software_Engineering-0891B2?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Problem_Solving-0F766E?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/Problem_Solving-0F766E?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
+\</p>
 
 - Artificial Intelligence & Intelligent Systems
-- Software Engineering & Architecture
-- Modern Web Technologies
-- Automation & Problem Solving
-- Open Source & Collaborative Development
+- Software Development
+- Web Technologies
+- Automation & Innovation
+- Real-world Problem Solving
 
 ---
 
-## ✦ TECH STACK & TOOLS
+## 𝐂𝐎𝐌𝐌𝐔𝐍𝐈𝐓𝐘 & 𝐈𝐍𝐈𝐓𝐈𝐀𝐓𝐈𝐕𝐄𝐒
 
-### Programming Languages
+### QUANTA — Technology & Management Society
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css&theme=dark" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/QUANTA-Think%20Beyond-312E81?style=for-the-badge](https://img.shields.io/badge/QUANTA-Think%20Beyond-312E81?style=for-the-badge)" />
+\</p>
 
-### Frameworks & Development
+A student-driven initiative connecting technology, leadership, creativity, and strategic thinking.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,dotnet,flutter,reactnative,sass&theme=dark" />
-</p>
-
-### Cloud, Hosting & Backend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,supabase,apache&theme=dark" />
-</p>
-
-### Design & Creative Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
-### Development & Version Control
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
-</p>
-
-### Libraries & Data
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+**Think Beyond. Lead Forward. Create Impact.**
 
 ---
 
-## ✦ FEATURED INITIATIVE
+## 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐍𝐀𝐋𝐘𝐓𝐈𝐂𝐒
 
-<p align="center">
-  <img src="https://img.shields.io/badge/QUANTA-Technology%20%26%20Management%20Society-7B2FF7?style=for-the-badge" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090A1A&title_color=38BDF8&icon_color=818CF8](https://github-readme-stats.vercel.app/api?username=sayemxamir\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=090A1A\&title_color=38BDF8\&icon_color=818CF8)" height="170" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true&bg_color=090A1A&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=090A1A\&title_color=38BDF8)" height="170" />
+\</p>
 
-### QUANTA — Think Beyond. Lead Forward. Create Impact.
-
-A student-driven initiative focused on connecting technology, leadership, creativity, and strategic thinking.
-
-- Building a collaborative student community.
-- Connecting developers, creative thinkers, and future leaders.
-- Encouraging innovation, teamwork, and practical learning.
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true&background=090A1A&ring=818CF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=sayemxamir\&theme=tokyonight\&hide_border=true\&background=090A1A\&ring=818CF8\&fire=38BDF8\&currStreakLabel=38BDF8)" width="85%" />
+\</p>
 
 ---
 
-## ✦ GITHUB STATISTICS
+## 𝐂𝐎𝐍𝐓𝐑𝐈𝐁𝐔𝐓𝐈𝐎𝐍 𝐀𝐂𝐓𝐈𝐕𝐈𝐓𝐘
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=00C9FF&icon_color=7B2FF7" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true&background=0D1117&ring=7B2FF7&fire=00C9FF&currStreakLabel=00C9FF" width="80%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sayemxamir&bg_color=090A1A&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sayemxamir\&bg_color=090A1A\&color=38BDF8\&line=818CF8\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+\</p>
 
 ---
 
-## ✦ CONTRIBUTION ACTIVITY
+## 𝐋𝐄𝐓'𝐒 𝐂𝐎𝐍𝐍𝐄𝐂𝐓
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayemxamir&bg_color=0D1117&color=00C9FF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%" />
-</p>
+\<p align="center">   \<a href="[https://github.com/sayemxamir](https://github.com/sayemxamir)">     \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sayemchaudhary/](https://www.linkedin.com/in/sayemchaudhary/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:sayem.codex\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-## ✦ GITHUB TROPHIES
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=BUILD.+LEARN.+INNOVATE.;THE+JOURNEY+HAS+JUST+BEGUN](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=BUILD.+LEARN.+INNOVATE.;THE+JOURNEY+HAS+JUST+BEGUN)." /> \</p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sayemxamir&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
-</p>
-
----
-
-## ✦ CONNECT WITH ME
-
-<p align="center">
-  <a href="https://github.com/sayemxamir">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sayemchaudhary/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sayem.codex@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=7B2FF7&center=true&vCenter=true&width=500&lines=Think.+Build.+Innovate.+Repeat.;The+Journey+Has+Just+Begun." />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF00CC&height=120&section=footer" width="100%" />
-</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:312E81,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090A1A,50:312E81,100:06B6D4\&height=120\&section=footer)" width="100%" /> \</p>
