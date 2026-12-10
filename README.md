@@ -1,15 +1,135 @@
-# 🎗️ 𝗔𝗯𝗼𝘂𝘁 𝗠𝗲:
-🔭 **Currently working on:** QUANTA  & innovative software projects.<br><br>👯 **Looking to collaborate on:** AI-powered applications, web development, and open-source projects.<br><br>🤝 **Looking for help with:** Software architecture, AI integration, and building scalable applications.<br><br>🌱 **Currently learning:** C++, Data Structures & Algorithms, JavaScript, Next.js, and Artificial Intelligence.<br><br>💬 **Ask me about:** C++, programming fundamentals, student tech projects, QUANTA, and my hackathon journey.<br><br>⚡ **Fun fact:** I believe the best way to learn technology is to turn ideas into real-world projects.
+# 👋 Hey, I'm Sayem!
 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality)" alt="Typing SVG" />
+\</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/SayemxChaudhary/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sayemchaudhary) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ch_sayem315) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@its_sayem_315) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sayem.codex@gmail.com) 
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100\:F107A3&height=180&section=header&text=SAYEM&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,50:7B2FF7,100\:F107A3\&height=180\&section=header\&text=SAYEM\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%" />
+\</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
+\<p align="center">
+&#x20; \<a href="[https://github.com/sayemxamir](https://github.com/sayemxamir)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=sayemxamir&label=Profile%20Views&color=7B2FF7&style=for-the-badge](https://komarev.com/ghpvc/?username=sayemxamir\&label=Profile%20Views\&color=7B2FF7\&style=for-the-badge)" alt="Profile Views"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sayemxamir?tab=followers](https://github.com/sayemxamir?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/sayemxamir?style=for-the-badge&color=00C9FF&label=Followers](https://img.shields.io/github/followers/sayemxamir?style=for-the-badge\&color=00C9FF\&label=Followers)" alt="Followers"/>
+&#x20; \</a>
+\</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=sayemxamir&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 🚀 About Me
+
+Hey! I'm **Muhammad Sayem**, a Computer Science student at **University of Engineering and Technology (UET), Lahore**.
+
+I'm passionate about Artificial Intelligence, Software Engineering, and emerging technologies. I enjoy exploring new ideas, experimenting with different technologies, and building projects that aim to solve real-world problems.
+
+- 🎓 BS Computer Science Student — UET Lahore ('30)
+- 🤖 Interested in Artificial Intelligence & Software Engineering
+- 💻 Exploring programming, modern frameworks, and software development
+- 🌱 Continuously learning and improving my technical skills
+- 🚀 Building projects and turning ideas into practical solutions
+- 🤝 Interested in collaboration, innovation, and open-source communities
+
+> "Learn continuously. Build fearlessly. Create meaningful impact."
+
+---
+
+## 🎯 What I'm Exploring
+
+- Artificial Intelligence & Intelligent Systems
+- Software Engineering & Architecture
+- Modern Web Development
+- Automation & Real-World Problem Solving
+- Open Source & Collaborative Development
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,js,html,css](https://skillicons.dev/icons?i=cpp,python,js,html,css)" />
+\</p>
+
+### 🌐 Frameworks & Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,dotnet,flutter,reactnative,sass](https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,dotnet,flutter,reactnative,sass)" />
+\</p>
+
+### ☁️ Cloud, Hosting & Backend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vercel,netlify,cloudflare,supabase,apache](https://skillicons.dev/icons?i=vercel,netlify,cloudflare,supabase,apache)" />
+\</p>
+
+### 🎨 Design & Creative Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,blender,canva](https://skillicons.dev/icons?i=figma,blender,canva)" />
+\</p>
+
+### ⚙️ Development & Version Control
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,githubactions](https://skillicons.dev/icons?i=git,github,githubactions)" />
+\</p>
+
+### 📊 Libraries & Data
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" />
+\</p>
+
+---
+
+## 🌟 Featured Project
+
+### QUANTA — Technology & Management Society
+
+A student-driven initiative focused on connecting technology, leadership, creativity, and strategic thinking.
+
+**Think Beyond. Lead Forward. Create Impact.**
+
+- Building a collaborative student community.
+- Connecting developers, creative thinkers, and future leaders.
+- Encouraging innovation, teamwork, and practical learning.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sayemxamir\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sayemxamir\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Streak"/> \</p>
+
+---
+
+## 🐍 Contribution Journey
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/sayemxamir/sayemxamir/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sayemxamir/sayemxamir/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake"/> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/sayemxamir](https://github.com/sayemxamir)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/sayemchaudhary/](https://www.linkedin.com/in/sayemchaudhary/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:sayem.codex\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+## ☕ Support My Journey
+
+If you appreciate my work, projects, or learning journey, your encouragement and support are always appreciated.
+
+Every bit of support motivates me to keep learning, experimenting, and building.
+
+---
+
+\<p align="center">   \<b>Think. Build. Innovate. Repeat.\</b> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100\:F107A3&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,50:7B2FF7,100\:F107A3\&height=100\&section=footer)" width="100%"/> \</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
