@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF00CC&height=200&section=header&text=Muhammad%20Sayem&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=CS%20Student%20%7C%20AI%20Enthusiast%20%7C%20Future%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" alt="header" />
 
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm1lMnBnc21mNHRlb3NqMWxubGJiem03dmQzZm50dWQyZzA4ZHI5YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DqiMTFxiXx0VaVZQbF/giphy.gif" alt="Profile GIF" height="260" />
+
+<br/>
+
 <a href="https://github.com/sayemxamir">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=620&lines=Computer+Science+%40+UET+Lahore;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality;Think.+Build.+Innovate.+Repeat." alt="Typing SVG" />
 </a>
@@ -97,24 +101,18 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=7B2FF7" height="180" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF" height="180" alt="languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true&background=0D1117&ring=7B2FF7&fire=00C9FF&currStreakLabel=00C9FF" width="80%" alt="streak" />
 
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/sayemxamir?style=for-the-badge&logo=github&color=00C9FF" alt="followers" />
+<img src="https://img.shields.io/github/stars/sayemxamir?style=for-the-badge&logo=github&color=7B2FF7" alt="stars" />
+
 </div>
 
 ---
 
-## 🐍 Contribution Snake
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/sayemxamir/sayemxamir/output/github-contribution-grid-snake-dark.svg" alt="snake" />
-</div>
-
----
 
 ## 💡 Fun Fact
 
