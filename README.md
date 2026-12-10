@@ -1,16 +1,10 @@
 # 👋 Hey, I'm Sayem!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C9FF\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality)" alt="Typing SVG" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C9FF\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Aspiring+Software+Engineer;Building+Ideas+Into+Reality)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=SAYEM&fontSize=55&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=160\&section=header\&text=SAYEM\&fontSize=55\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=SAYEM&fontSize=55&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=160\&section=header\&text=SAYEM\&fontSize=55\&fontColor=ffffff\&animation=fadeIn)" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=sayemxamir&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=sayemxamir\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"/>
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sayemxamir&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=sayemxamir\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"/> \</p>
 
 ---
 
@@ -45,9 +39,7 @@ I'm passionate about Artificial Intelligence, Software Engineering, and emerging
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,js,html,css](https://skillicons.dev/icons?i=cpp,python,js,html,css)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,python,js,html,css](https://skillicons.dev/icons?i=cpp,python,js,html,css)" /> \</p>
 
 **Frameworks & Development**
 
@@ -75,9 +67,7 @@ I'm passionate about Artificial Intelligence, Software Engineering, and emerging
 
 **Libraries**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" /> \</p>
 
 ---
 
@@ -97,14 +87,9 @@ A student-driven initiative connecting technology, leadership, creativity, and s
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sayemxamir\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sayemxamir&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sayemxamir\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sayemxamir\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sayemxamir\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sayemxamir&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sayemxamir\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Streak"/> \</p>
 
 ---
 
@@ -117,3 +102,4 @@ A student-driven initiative connecting technology, leadership, creativity, and s
 \<p align="center">   \<b>Think. Build. Innovate. Repeat.\</b> \</p>
 
 \<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%"/> \</p>
+
